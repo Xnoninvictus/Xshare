@@ -2,8 +2,6 @@
 
 A Python‑based local file transfer application using Flask that enables devices on the same network (Wi‑Fi or hotspot) to share files via a browser interface. Xshare launches a local web server, provides a fixed URL and QR code, and manages file uploads/downloads with progress tracking, a system tray icon, and compatibility with SHAREit mobile clients.
 
---
-
 ## Project Structure
 
 ```
